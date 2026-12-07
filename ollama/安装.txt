@@ -1,0 +1,1 @@
+把 Modelfile 第一行的 replace-with-local-model 改成这台机器上已经安装的模型名，然后在本目录执行：ollama create tuwe-issue -f Modelfile。之后用 ollama run tuwe-issue。

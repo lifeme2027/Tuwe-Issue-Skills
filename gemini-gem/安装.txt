@@ -1,0 +1,1 @@
+在 Gemini 网页或 App 的 Gem 说明中粘贴 instructions.md。命令行 Gemini CLI 使用同级目录 gemini-cli 里的技能文件夹。

@@ -1,0 +1,1 @@
+在 LobeChat 的助手导入中选择 agent.json。角色设定在 config.systemRole。若导入界面不收 JSON，则把该字段的文本粘贴到角色设定。

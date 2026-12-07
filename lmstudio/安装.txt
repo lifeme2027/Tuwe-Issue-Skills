@@ -1,0 +1,1 @@
+在 LM Studio 侧边栏的预设菜单选择 Import，导入 tuwe-issue.preset.json。这是 LM Studio 0.3 仍可读取的预设文件，系统提示在 inference_params.pre_prompt，不改模型的对话模板。也可把该文件复制到 %USERPROFILE%\.lmstudio\config-presets 。说明书在同一目录。

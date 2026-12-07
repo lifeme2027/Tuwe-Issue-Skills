@@ -1,0 +1,1 @@
+将 tuwe-issue 文件夹复制到 %USERPROFILE%\.grok\skills\tuwe-issue 。Grok 读取其中的 SKILL.md。

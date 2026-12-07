@@ -1,0 +1,1 @@
+将 tuwe-issue.md 复制到项目 .continue\rules\tuwe-issue.md 。description 用来判断何时启用，不会插入每一次对话。

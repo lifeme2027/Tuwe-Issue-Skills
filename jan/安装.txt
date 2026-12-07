@@ -1,0 +1,1 @@
+将 assistant.json 复制到 %APPDATA%\Jan\data\assistants\tuwe-issue\assistant.json ，然后重启 Jan，在助手列表中选择 TuweIssue 免费版发行。

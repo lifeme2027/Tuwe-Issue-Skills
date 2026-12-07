@@ -1,0 +1,31 @@
+TuweIssue 免费版发行发布包
+示例邮箱一律是 xxxx@yyyy.com。每个目录都带说明书 TuweIssue免费版发行示例.docx。
+技能正文要求 Windows PowerShell 5.1，以及访问 https://base.tuwe.com。
+
+读取 SKILL.md 的平台，导入对应目录里的 tuwe-issue 文件夹：
+- grok
+- claude
+- cursor
+- codex
+- gemini-cli
+- github-copilot
+- chatgpt
+- opencode
+
+本地和其他客户端，使用该目录里的原生文件：
+- lmstudio：tuwe-issue.preset.json
+- ollama：Modelfile
+- jan：assistant.json
+- open-webui：tuwe-issue.skill
+- gpt4all：system-prompt.txt
+- anythingllm：system-prompt.md
+- cherry-studio：system-prompt.md，另附 tuwe-issue 文件夹
+- continue：tuwe-issue.md
+- cline：tuwe-issue.md
+- roo-code：tuwe-issue.md
+- windsurf：tuwe-issue.md，另附 tuwe-issue 文件夹
+- lobe-chat：agent.json
+- chatbox：system-prompt.txt
+- gemini-gem：instructions.md
+
+各目录里的 安装.txt 写着具体放置位置。

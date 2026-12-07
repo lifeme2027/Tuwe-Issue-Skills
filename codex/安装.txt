@@ -1,0 +1,1 @@
+将 tuwe-issue 文件夹复制到 %USERPROFILE%\.agents\skills\tuwe-issue 。旧路径 %USERPROFILE%\.codex\skills\tuwe-issue 同样可用。

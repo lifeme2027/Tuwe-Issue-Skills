@@ -1,0 +1,1 @@
+将 tuwe-issue.md 复制到项目 .windsurf\rules\tuwe-issue.md 。trigger 是 model_decision，由模型在发行请求时选用。若当前 Windsurf 已读取 Agent Skills，改用同目录 tuwe-issue 文件夹，放到 .agents\skills\tuwe-issue 。

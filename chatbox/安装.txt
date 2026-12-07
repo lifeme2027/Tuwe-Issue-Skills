@@ -1,0 +1,1 @@
+新建一条提示词或角色，把 system-prompt.txt 全文粘贴到提示词内容。Chatbox 没有独立的 SKILL.md 导入。
