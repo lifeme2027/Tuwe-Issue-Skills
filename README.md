@@ -1,5 +1,9 @@
 # Tuwe-Issue-Skills
 
+<p align="center">
+  <img src="assets/logo.png" alt="base.tuwe.com" width="720">
+</p>
+
 TuweIssue 免费版发行技能发布包。在 Windows 上通过 https://base.tuwe.com 发行一份免费母版。示例邮箱是 `xxxx@yyyy.com`。
 
 每个目录都带有说明书 `TuweIssue免费版发行示例.docx`。具体放置位置写在该目录的 `安装.txt`。完整对照见 `发布说明.txt`。
