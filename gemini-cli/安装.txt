@@ -1,1 +1,1 @@
-将 tuwe-issue 文件夹复制到 %USERPROFILE%\.gemini\skills\tuwe-issue ，或项目里的 .gemini\skills\tuwe-issue 。
+Copy the tuwe-issue folder to %USERPROFILE%\.gemini\skills\tuwe-issue, or to .gemini\skills\tuwe-issue in the project.

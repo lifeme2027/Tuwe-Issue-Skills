@@ -1,1 +1,1 @@
-将 tuwe-issue.md 复制到项目 .continue\rules\tuwe-issue.md 。description 用来判断何时启用，不会插入每一次对话。
+Copy tuwe-issue.md to .continue\rules\tuwe-issue.md in the project. The description decides when the rule applies. It is not inserted into every chat.

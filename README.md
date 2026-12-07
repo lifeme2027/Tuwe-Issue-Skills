@@ -4,15 +4,15 @@
   <img src="assets/logo.png" alt="base.tuwe.com" width="720">
 </p>
 
-TuweIssue 免费版发行技能发布包。在 Windows 上通过 https://base.tuwe.com 发行一份免费母版。示例邮箱是 `xxxx@yyyy.com`。
+Skill packages for issuing one TuweIssue free master on Windows through https://base.tuwe.com. The sample mailbox is `xxxx@yyyy.com`.
 
-每个目录都带有说明书 `TuweIssue免费版发行示例.docx`。具体放置位置写在该目录的 `安装.txt`。完整对照见 `发布说明.txt`。
+Each directory includes the guide `TuweIssue免费版发行示例.docx`. The install path for that client is in `安装.txt`. The full list is in `发布说明.txt`.
 
-技能正文要求 Windows PowerShell 5.1，以及访问 https://base.tuwe.com。一次只发行一份正文或一个不超过 20MB 的文件。
+The skill needs Windows PowerShell 5.1 and access to https://base.tuwe.com. One request issues one text body, or one file of at most 20MB.
 
-## 读取 SKILL.md 的平台
+## Clients that read SKILL.md
 
-把对应目录里的 `tuwe-issue` 文件夹复制到该平台的 skills 目录：
+Copy the `tuwe-issue` folder from the matching directory into that client's skills directory:
 
 - grok
 - claude
@@ -23,9 +23,9 @@ TuweIssue 免费版发行技能发布包。在 Windows 上通过 https://base.tu
 - chatgpt
 - opencode
 
-## 本地框架和其他客户端
+## Local apps and other clients
 
-| 目录 | 导入文件 |
+| Directory | File to import |
 | --- | --- |
 | lmstudio | `tuwe-issue.preset.json` |
 | ollama | `Modelfile` |
@@ -33,13 +33,13 @@ TuweIssue 免费版发行技能发布包。在 Windows 上通过 https://base.tu
 | open-webui | `tuwe-issue.skill` |
 | gpt4all | `system-prompt.txt` |
 | anythingllm | `system-prompt.md` |
-| cherry-studio | `system-prompt.md`，另附 `tuwe-issue` 文件夹 |
+| cherry-studio | `system-prompt.md`, plus the `tuwe-issue` folder |
 | continue | `tuwe-issue.md` |
 | cline | `tuwe-issue.md` |
 | roo-code | `tuwe-issue.md` |
-| windsurf | `tuwe-issue.md`，另附 `tuwe-issue` 文件夹 |
+| windsurf | `tuwe-issue.md`, plus the `tuwe-issue` folder |
 | lobe-chat | `agent.json` |
 | chatbox | `system-prompt.txt` |
 | gemini-gem | `instructions.md` |
 
-Ollama 的 `Modelfile` 第一行是 `replace-with-local-model`，创建前改成这台机器上已经安装的模型名。
+The first line of the Ollama `Modelfile` is `replace-with-local-model`. Replace it with a model already installed on this machine before you create the model.

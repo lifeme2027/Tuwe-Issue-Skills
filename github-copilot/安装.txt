@@ -1,1 +1,1 @@
-将 tuwe-issue 文件夹复制到仓库 .github\skills\tuwe-issue ，或用户目录 %USERPROFILE%\.copilot\skills\tuwe-issue 。
+Copy the tuwe-issue folder to .github\skills\tuwe-issue in the repository, or to %USERPROFILE%\.copilot\skills\tuwe-issue.

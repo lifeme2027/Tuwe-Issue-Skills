@@ -1,1 +1,1 @@
-新建一条提示词或角色，把 system-prompt.txt 全文粘贴到提示词内容。Chatbox 没有独立的 SKILL.md 导入。
+Create a prompt or a role and paste all of system-prompt.txt into the prompt body. Chatbox has no separate SKILL.md import.

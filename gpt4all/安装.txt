@@ -1,1 +1,1 @@
-打开对应模型的设置，把 system-prompt.txt 全文粘贴到系统消息。按 GPT4All 的要求，这里是纯文本，不含控制标记。说明书在同一目录。
+Open the settings for the model and paste all of system-prompt.txt into the system message. GPT4All expects plain text here, with no control tokens. The guide is in the same directory.

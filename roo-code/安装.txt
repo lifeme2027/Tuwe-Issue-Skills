@@ -1,1 +1,1 @@
-将 tuwe-issue.md 复制到项目 .roo\rules\tuwe-issue.md 。
+Copy tuwe-issue.md to .roo\rules\tuwe-issue.md in the project.

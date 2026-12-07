@@ -1,1 +1,1 @@
-在 LM Studio 侧边栏的预设菜单选择 Import，导入 tuwe-issue.preset.json。这是 LM Studio 0.3 仍可读取的预设文件，系统提示在 inference_params.pre_prompt，不改模型的对话模板。也可把该文件复制到 %USERPROFILE%\.lmstudio\config-presets 。说明书在同一目录。
+In the LM Studio sidebar, open the preset menu and choose Import, then import tuwe-issue.preset.json. This is the preset format LM Studio 0.3 still reads. The system prompt is inference_params.pre_prompt, and the model's chat template is left unchanged. You can also copy the file to %USERPROFILE%\.lmstudio\config-presets. The guide is in the same directory.

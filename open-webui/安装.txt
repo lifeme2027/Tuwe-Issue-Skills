@@ -1,1 +1,1 @@
-在 Open WebUI 的 Workspace、Skills 中选择 Import，导入 tuwe-issue.skill。该文件是压缩包，根目录就是 SKILL.md。也可以用 Import folder 选择 tuwe-issue 文件夹。
+In Open WebUI, open Workspace, then Skills, choose Import, and import tuwe-issue.skill. That file is an archive whose root entry is SKILL.md. You can also use Import folder and select the tuwe-issue folder.

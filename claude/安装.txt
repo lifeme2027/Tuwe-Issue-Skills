@@ -1,1 +1,1 @@
-将 tuwe-issue 文件夹复制到 %USERPROFILE%\.claude\skills\tuwe-issue 。Claude Code 读取其中的 SKILL.md。
+Copy the tuwe-issue folder to %USERPROFILE%\.claude\skills\tuwe-issue. Claude Code reads the SKILL.md inside it.

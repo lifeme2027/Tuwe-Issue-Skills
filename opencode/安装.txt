@@ -1,1 +1,1 @@
-将 tuwe-issue 文件夹复制到项目 .agents\skills\tuwe-issue ，或用户目录 %USERPROFILE%\.agents\skills\tuwe-issue 。
+Copy the tuwe-issue folder to .agents\skills\tuwe-issue in the project, or to %USERPROFILE%\.agents\skills\tuwe-issue.

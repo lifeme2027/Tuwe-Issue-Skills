@@ -1,1 +1,1 @@
-把 system-prompt.md 粘贴到工作区的系统提示词。AnythingLLM 的 Agent Skill 是带 handler.js 的工具插件，不能用来装这段发行步骤，所以本包使用系统提示词。
+Paste system-prompt.md into the workspace system prompt. An AnythingLLM agent skill is a tool plugin with handler.js, so it cannot carry these issue steps. This package uses a system prompt instead.

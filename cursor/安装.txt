@@ -1,1 +1,1 @@
-将 tuwe-issue 文件夹复制到 %USERPROFILE%\.cursor\skills\tuwe-issue ，或项目里的 .cursor\skills\tuwe-issue 。
+Copy the tuwe-issue folder to %USERPROFILE%\.cursor\skills\tuwe-issue, or to .cursor\skills\tuwe-issue in the project.

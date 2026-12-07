@@ -1,1 +1,1 @@
-将 tuwe-issue.md 复制到项目 .clinerules\tuwe-issue.md 。
+Copy tuwe-issue.md to .clinerules\tuwe-issue.md in the project.

@@ -1,1 +1,1 @@
-新建助手，把 system-prompt.md 粘贴到系统提示词。若当前版本能导入 Agent Skills，则使用同目录的 tuwe-issue 文件夹。
+Create an assistant and paste system-prompt.md into the system prompt. If this version can import Agent Skills, use the tuwe-issue folder in the same directory.
