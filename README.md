@@ -6,7 +6,7 @@
 
 Skill packages for issuing one TuweIssue free master on Windows through https://base.tuwe.com. The sample mailbox is `xxxx@yyyy.com`.
 
-Each directory includes the guide `TuweIssue免费版发行示例.docx`. The install path for that client is in `安装.txt`. The full list is in `发布说明.txt`.
+Each directory includes the guide `tuwe-issue-free-example.docx`. The install path for that client is in `INSTALL.txt`. The full list is in `PACKAGES.txt`.
 
 The skill needs Windows PowerShell 5.1 and access to https://base.tuwe.com. One request issues one text body, or one file of at most 20MB.
 

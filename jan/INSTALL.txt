@@ -1,0 +1,1 @@
+Copy assistant.json to %APPDATA%\Jan\data\assistants\tuwe-issue\assistant.json, restart Jan, and select "TuweIssue free issue" in the assistant list.

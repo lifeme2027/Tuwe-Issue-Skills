@@ -1,1 +1,0 @@
-Copy assistant.json to %APPDATA%\Jan\data\assistants\tuwe-issue\assistant.json, restart Jan, and select "TuweIssue 免费版发行" in the assistant list.

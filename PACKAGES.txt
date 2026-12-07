@@ -1,5 +1,5 @@
 TuweIssue free-master skill packages
-The sample mailbox is always xxxx@yyyy.com. Each directory includes the guide TuweIssue免费版发行示例.docx.
+The sample mailbox is always xxxx@yyyy.com. Each directory includes the guide tuwe-issue-free-example.docx.
 The skill needs Windows PowerShell 5.1 and access to https://base.tuwe.com.
 
 Clients that read SKILL.md. Import the tuwe-issue folder from that directory:
@@ -28,4 +28,4 @@ Local apps and other clients. Use the native file in that directory:
 - chatbox: system-prompt.txt
 - gemini-gem: instructions.md
 
-Each directory's 安装.txt gives the exact install path.
+Each directory's INSTALL.txt gives the exact install path.
