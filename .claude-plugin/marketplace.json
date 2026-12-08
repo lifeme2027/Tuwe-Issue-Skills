@@ -1,0 +1,13 @@
+{
+  "name": "tuwe-issue-skills",
+  "owner": {
+    "name": "lifeme2027"
+  },
+  "plugins": [
+    {
+      "name": "tuwe-issue-skills",
+      "source": "./",
+      "description": "Issue a TuweIssue free master on Windows through https://base.tuwe.com."
+    }
+  ]
+}

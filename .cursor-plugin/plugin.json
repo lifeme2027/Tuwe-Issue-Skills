@@ -1,0 +1,10 @@
+{
+  "name": "tuwe-issue-skills",
+  "description": "Issue a TuweIssue free master on Windows through https://base.tuwe.com after mailbox verification.",
+  "version": "1.0.0",
+  "author": {
+    "name": "lifeme2027"
+  },
+  "homepage": "https://base.tuwe.com",
+  "license": "MIT"
+}
