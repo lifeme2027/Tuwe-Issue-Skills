@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tuwe-issue-skills",
-  "version": "1.0.1",
-  "description": "Issue a TuweIssue free master on Windows through https://base.tuwe.com after mailbox verification.",
+  "version": "1.0.2",
+  "description": "Issue a TuweIssue master on Windows through https://base.tuwe.com. Free and standard use a verified mailbox. Pro uses a member session after the wallet signs the site message.",
   "author": {
     "name": "lifeme2027",
     "url": "https://github.com/lifeme2027"

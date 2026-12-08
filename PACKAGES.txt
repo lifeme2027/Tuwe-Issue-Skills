@@ -1,6 +1,7 @@
-TuweIssue free-master skill packages
-The sample mailbox is always xxxx@yyyy.com. Each directory includes the guide tuwe-issue-free-example.docx.
-The skill needs Windows PowerShell 5.1 and access to https://base.tuwe.com.
+TuweIssue skill packages, version 1.0.2.
+Free and standard use a verified mailbox. Pro uses the member session after kasnet-wallet signs the site message.
+The sample mailbox is always xxxx@yyyy.com. Each directory includes tuwe-issue-free-example.docx and tuwe-issue-pro-example.docx.
+The skill needs Windows PowerShell 5.1 and access to https://base.tuwe.com. A pro issue also needs kasnet-wallet.
 
 Clients that read SKILL.md. Import the tuwe-issue folder from that directory:
 - grok
