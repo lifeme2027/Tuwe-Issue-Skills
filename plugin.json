@@ -1,0 +1,13 @@
+{
+  "name": "tuwe-issue-skills",
+  "version": "1.0.0",
+  "description": "Issue a TuweIssue free master on Windows through https://base.tuwe.com after mailbox verification.",
+  "author": {
+    "name": "lifeme2027"
+  },
+  "homepage": "https://base.tuwe.com",
+  "repository": "https://github.com/lifeme2027/Tuwe-Issue-Skills",
+  "license": "MIT",
+  "keywords": ["tuweissue", "tuwe", "skills", "windows", "powershell"],
+  "skills": "./skills/"
+}
