@@ -1,0 +1,6 @@
+{
+  "name": "tuwe-issue-skills",
+  "version": "1.0.0",
+  "description": "Issue a TuweIssue free master on Windows through https://base.tuwe.com after mailbox verification.",
+  "homepage": "https://base.tuwe.com"
+}
